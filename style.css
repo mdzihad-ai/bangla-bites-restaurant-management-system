@@ -1,0 +1,875 @@
+/* ============================================
+   BANGLA BITES
+   ROYAL BENGAL — ESPRESSO, EMERALD & ANTIQUE GOLD
+   PREMIUM RESTAURANT THEME
+============================================ */
+
+:root {
+  /* ROYAL BENGAL: ESPRESSO + EMERALD */
+  --espresso: #0B1511;
+  --dark-chocolate: #102C22;
+  --chocolate: #182B22;
+  --coffee: #294735;
+  --coffee-light: #45654D;
+
+  /* ANTIQUE / CHAMPAGNE GOLD */
+  --gold: #C5A66B;
+  --gold-light: #E1CB98;
+  --gold-dark: #96743D;
+
+  /* BACKGROUNDS */
+  --background: #0B1511;
+  --surface: #102C22;
+  --surface-light: #182B22;
+
+  /* TEXT */
+  --cream: #F5EBDD;
+  --ivory: #E9DCC6;
+  --muted: #BBAE9E;
+  --text-primary: #F5EBDD;
+  --text-secondary: #18231D;
+  --text-muted: #BBAE9E;
+
+  /* UI */
+  --border: rgba(197, 166, 107, 0.27);
+  --button-bg: #C5A66B;
+  --button-text: #0B1511;
+  --button-hover: #E1CB98;
+  --success: #779879;
+  --danger: #C16B60;
+
+  /* EFFECTS */
+  --transition: all 0.3s ease;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.30);
+  --shadow-lg: 0 18px 45px rgba(0, 0, 0, 0.40);
+  --radius: 14px;
+  --radius-lg: 20px;
+}
+
+/* 2. GLOBAL STYLES */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: var(--cream);
+  background: var(--espresso);
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+.display-title {
+  font-family: "Playfair Display", serif;
+}
+
+a {
+  transition: var(--transition);
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--espresso);
+}
+
+/* 3. NAVIGATION BAR */
+
+.site-nav {
+  background: var(--dark-chocolate);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-family: "Cinzel", "Playfair Display", serif;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  font-size: 1.1rem;
+  color: var(--cream) !important;
+}
+
+.brand span:last-child {
+  color: var(--gold);
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--espresso);
+  margin-right: 5px;
+}
+
+.nav-link {
+  color: var(--ivory) !important;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold-light) !important;
+}
+
+/* 4. BUTTONS */
+
+.btn-gold {
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  color: var(--espresso);
+  font-weight: 700;
+  border-radius: 8px;
+  transition: var(--transition);
+}
+
+.btn-gold:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  color: var(--espresso);
+  transform: translateY(-2px);
+}
+
+.btn-outline-green {
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.btn-outline-green:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--espresso);
+}
+
+.btn-primary {
+  background: var(--coffee);
+  border-color: var(--gold);
+  color: var(--cream);
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--espresso);
+}
+
+/* 5. HERO SECTION */
+
+.hero {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 27, 22, 0.95),
+      rgba(11, 38, 31, 0.72),
+      rgba(7, 27, 22, 0.24)
+    ),
+    url("https://images.pexels.com/photos/9609840/pexels-photo-9609840.jpeg")
+      center / cover;
+
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  color: var(--cream);
+}
+
+.hero-content {
+  max-width: 650px;
+  padding: 90px 0;
+}
+
+.eyebrow {
+  color: var(--gold-light);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.78rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5.3rem);
+  line-height: 1.05;
+  font-weight: 800;
+  color: var(--cream);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: var(--ivory);
+  max-width: 540px;
+}
+
+/* 6. SECTION STYLES */
+
+.section-pad {
+  padding: 78px 0;
+}
+
+.section-kicker {
+  color: var(--gold-dark);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 800;
+  font-size: 0.75rem;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: var(--espresso);
+}
+
+.soft-section {
+  background: var(--cream);
+  color: var(--espresso);
+}
+
+.soft-section h1,
+.soft-section h2,
+.soft-section h3,
+.soft-section h4 {
+  color: var(--espresso);
+}
+
+/* 7. FOOD CARDS */
+
+.food-card {
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--chocolate);
+  color: var(--cream);
+  transition: var(--transition);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.35);
+}
+
+.food-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  background: var(--coffee);
+}
+
+.food-card .card-body {
+  padding: 20px;
+}
+
+.food-card .card-title {
+  color: var(--cream);
+}
+
+.food-card p {
+  color: var(--ivory);
+  opacity: 0.95;
+  line-height: 1.7;
+}
+
+.food-price {
+  color: var(--gold-light);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+/* 8. CATEGORY PILLS */
+
+.pill {
+  border-radius: 30px;
+  padding: 9px 17px;
+  border: 1px solid var(--border);
+  background: var(--chocolate);
+  color: var(--ivory);
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.pill.active,
+.pill:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--espresso);
+}
+
+/* 9. FEATURE BOXES */
+
+.feature-box {
+  background: var(--chocolate);
+  color: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 25px;
+  height: 100%;
+  transition: var(--transition);
+}
+
+.feature-box:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow);
+}
+
+.feature-box h3,
+.feature-box h4,
+.feature-box h5 {
+  color: var(--cream);
+}
+
+.feature-box p {
+  color: var(--ivory);
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: rgba(198, 161, 91, 0.16);
+  color: var(--gold-light);
+  font-size: 1.2rem;
+}
+
+/* 10. PAGE HERO */
+
+.page-hero {
+  background: linear-gradient(135deg, var(--dark-chocolate), var(--coffee));
+
+  color: var(--cream);
+  padding: 65px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  color: var(--cream);
+}
+
+/* 11. FORMS */
+
+.form-control,
+.form-select {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: var(--chocolate);
+  color: var(--cream);
+}
+
+.form-control::placeholder {
+  color: var(--muted);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--dark-chocolate);
+  color: var(--cream);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(198, 161, 91, 0.18);
+}
+
+.form-select option {
+  background: var(--chocolate);
+  color: var(--cream);
+}
+
+.form-label {
+  color: var(--ivory);
+  font-weight: 600;
+}
+
+/* 12. FOOTER */
+
+.site-footer {
+  background: #07110D;
+  color: var(--cream);
+  border-top: 1px solid var(--border);
+}
+
+.site-footer h6 {
+  font-weight: 800;
+  margin-bottom: 17px;
+  color: var(--gold-light);
+}
+
+.site-footer a {
+  display: block;
+  color: var(--ivory);
+  text-decoration: none;
+  margin: 8px 0;
+}
+
+.site-footer a:hover {
+  color: var(--gold-light);
+  padding-left: 4px;
+}
+
+.footer-muted {
+  color: var(--muted);
+}
+
+.footer-line {
+  border-color: rgba(247, 240, 228, 0.15);
+}
+
+/* 13. RATINGS & STATISTICS */
+
+.rating {
+  color: var(--gold-light);
+}
+
+.stat-card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--chocolate);
+  color: var(--cream);
+  box-shadow: var(--shadow);
+}
+
+/* 14. ADMIN DASHBOARD */
+
+.admin-shell {
+  min-height: 100vh;
+  background: var(--espresso);
+  color: var(--cream);
+}
+
+.admin-sidebar {
+  background: var(--dark-chocolate);
+  min-height: 100vh;
+  color: var(--cream);
+  border-right: 1px solid var(--border);
+}
+
+.admin-sidebar a {
+  display: block;
+  color: var(--ivory);
+  text-decoration: none;
+  padding: 11px 16px;
+  border-radius: 9px;
+  margin: 3px 0;
+  transition: var(--transition);
+}
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+  background: var(--coffee);
+  color: var(--gold-light);
+}
+
+.admin-main {
+  padding: 28px;
+  color: var(--cream);
+}
+
+/* 15. TABLES */
+
+.table {
+  color: var(--cream);
+  border-color: var(--border);
+}
+
+.table thead th {
+  background: var(--coffee);
+  color: var(--gold-light);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-color: var(--border);
+}
+
+.table tbody td {
+  background: var(--chocolate);
+  color: var(--ivory);
+  border-color: var(--border);
+  vertical-align: middle;
+}
+
+.table tbody tr:hover td {
+  background: var(--coffee);
+  color: var(--cream);
+}
+
+/* 16. BADGES & EMPTY STATES */
+
+.badge-soft {
+  background: rgba(198, 161, 91, 0.16);
+  color: var(--gold-light);
+}
+
+.empty-state {
+  padding: 45px 20px;
+  text-align: center;
+  background: var(--chocolate);
+  color: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+/* 17. MAP */
+
+.map-frame {
+  width: 100%;
+  min-height: 350px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+/* 18. CART */
+
+.cart-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  background: var(--gold);
+  color: var(--espresso);
+  font-size: 0.72rem;
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+/* 19. AUTHENTICATION */
+
+.auth-wrap {
+  max-width: 510px;
+  margin: 55px auto;
+}
+
+.auth-card {
+  background: var(--chocolate);
+  color: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.auth-card h1,
+.auth-card h2,
+.auth-card h3 {
+  color: var(--cream);
+}
+
+.text-muted-custom {
+  color: var(--muted);
+}
+
+/* 20. RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 520px;
+  }
+
+  .hero-content {
+    padding: 70px 0;
+  }
+
+  .section-pad {
+    padding: 55px 0;
+  }
+
+  .admin-sidebar {
+    min-height: auto;
+  }
+
+  .admin-main {
+    padding: 18px;
+  }
+}
+
+/* =========================================================
+   BANGLA BITES — COMPATIBILITY & CONTRAST FIXES
+   Keep this block at the END of style.css.
+   It corrects dark/light section contrast and Bootstrap defaults.
+========================================================= */
+
+/* Global text and heading defaults */
+body {
+  color: var(--cream);
+  background-color: var(--espresso);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.display-title {
+  color: var(--cream);
+}
+
+/* Headings on dark sections must remain light.
+   Light sections explicitly switch to dark text below. */
+.section-title {
+  color: var(--cream);
+}
+
+.section-kicker {
+  color: var(--gold-light);
+}
+
+/* Light section content */
+.soft-section {
+  background-color: var(--cream);
+  color: var(--espresso);
+}
+
+.soft-section h1,
+.soft-section h2,
+.soft-section h3,
+.soft-section h4,
+.soft-section h5,
+.soft-section h6,
+.soft-section .section-title {
+  color: var(--espresso);
+}
+
+.soft-section .section-kicker {
+  color: var(--gold-dark);
+}
+
+.soft-section p,
+.soft-section li,
+.soft-section .text-muted,
+.soft-section .text-muted-custom {
+  color: #24422d;
+}
+
+/* Keep cards readable even when Bootstrap card classes are also present */
+.food-card,
+.feature-box,
+.stat-card,
+.auth-card,
+.empty-state {
+  background-color: var(--chocolate);
+  color: var(--cream);
+}
+
+.food-card .card-title,
+.food-card h1,
+.food-card h2,
+.food-card h3,
+.feature-box h1,
+.feature-box h2,
+.feature-box h3,
+.feature-box h4,
+.auth-card h1,
+.auth-card h2,
+.auth-card h3 {
+  color: var(--cream);
+}
+
+.food-card p,
+.feature-box p {
+  color: var(--ivory);
+}
+
+/* Bootstrap button overrides */
+.btn-primary {
+  --bs-btn-color: var(--cream);
+  --bs-btn-bg: var(--coffee);
+  --bs-btn-border-color: var(--gold);
+  --bs-btn-hover-color: var(--espresso);
+  --bs-btn-hover-bg: var(--gold);
+  --bs-btn-hover-border-color: var(--gold);
+  --bs-btn-active-color: var(--espresso);
+  --bs-btn-active-bg: var(--gold-light);
+  --bs-btn-active-border-color: var(--gold-light);
+  --bs-btn-disabled-color: var(--muted);
+  --bs-btn-disabled-bg: var(--coffee);
+  --bs-btn-disabled-border-color: var(--coffee);
+}
+
+.btn-outline-green {
+  background: transparent;
+  border-radius: 8px;
+}
+
+.btn-outline-green:hover,
+.btn-outline-green:focus-visible {
+  color: var(--espresso) !important;
+}
+
+/* Bootstrap form controls */
+.form-control,
+.form-select {
+  background-color: var(--chocolate);
+  color: var(--cream);
+  border-color: var(--border);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--dark-chocolate);
+  color: var(--cream);
+  border-color: var(--gold);
+}
+
+.form-control:disabled,
+.form-control[readonly],
+.form-select:disabled {
+  background-color: #74807d;
+  color: var(--muted);
+}
+
+.form-control::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+/* Ensure links remain visible on dark backgrounds */
+a {
+  color: var(--gold-light);
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+/* Tables: override Bootstrap's table variables as well as cell styles */
+.table {
+  --bs-table-color: var(--ivory);
+  --bs-table-bg: var(--chocolate);
+  --bs-table-border-color: var(--border);
+  --bs-table-striped-color: var(--ivory);
+  --bs-table-striped-bg: #203B2D;
+  --bs-table-hover-color: var(--cream);
+  --bs-table-hover-bg: var(--coffee);
+}
+
+/* Dropdowns and navigation toggler on dark navigation */
+.site-nav .navbar-toggler {
+  border-color: var(--border);
+}
+
+.site-nav .navbar-toggler-icon {
+  filter: invert(1) sepia(0.2) saturate(0.5);
+}
+
+.site-nav .dropdown-menu {
+  background-color: var(--dark-chocolate);
+  border: 1px solid var(--border);
+}
+
+.site-nav .dropdown-item {
+  color: var(--ivory);
+}
+
+.site-nav .dropdown-item:hover,
+.site-nav .dropdown-item:focus {
+  color: var(--espresso);
+  background-color: var(--gold-light);
+}
+
+/* Images should not overflow their cards */
+.food-card img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Accessible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+/* Responsive overflow protection */
+@media (max-width: 767px) {
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .hero {
+    background-position: center;
+  }
+}
+
+
+/* =========================================================
+   FINAL ACCESSIBILITY & CONTRAST SAFEGUARDS
+   Existing layout and component structure are preserved.
+========================================================= */
+
+.food-card .card-title,
+.food-card .card-title a {
+  color: var(--cream);
+}
+
+.food-card p,
+.food-card .card-text,
+.feature-box p,
+.feature-box li {
+  color: var(--ivory);
+}
+
+.soft-section .food-card,
+.soft-section .feature-box {
+  color: var(--cream);
+}
+
+.soft-section .food-card p,
+.soft-section .feature-box p {
+  color: var(--ivory);
+}
+
+.site-nav .navbar-brand:hover,
+.site-footer a:focus-visible {
+  color: var(--gold-light);
+}
+
+.btn-gold:focus-visible,
+.btn-primary:focus-visible,
+.btn-outline-green:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+
+/* ROYAL BENGAL EXPERIENCE — FINAL COMPONENT POLISH */
+.text-muted { color: var(--muted) !important; }
+.soft-section .text-muted { color: #526157 !important; }
+.admin-main .card,
+.admin-main .modal-content,
+.admin-main .dropdown-menu {
+  color: var(--cream);
+  background: var(--chocolate);
+  border: 1px solid var(--border);
+}
+.admin-main .card-header,
+.admin-main .modal-header,
+.admin-main .modal-footer {
+  color: var(--gold-light);
+  background: var(--dark-chocolate);
+  border-color: var(--border);
+}
+.admin-main .form-check-label { color: var(--ivory); }
+.admin-main .alert { border-radius: 12px; }
+.admin-main .alert-success { color: #DCEBDD; background: #203B2D; border-color: #45654D; }
+.admin-main .alert-danger { color: #F7DFDB; background: #492923; border-color: #875047; }
+.admin-main .alert-info { color: #DCE9E3; background: #1D3B36; border-color: #42665B; }
+.admin-main .btn-outline-secondary { color: var(--ivory); border-color: var(--border); }
+.admin-main .btn-outline-secondary:hover { color: var(--espresso); background: var(--gold-light); border-color: var(--gold-light); }
+.admin-main .table-responsive { border: 1px solid var(--border); border-radius: 12px; }
+.site-nav { background: rgba(11, 21, 17, .96); backdrop-filter: blur(14px); }
+.hero { background-color: var(--espresso); background-blend-mode: normal; }
