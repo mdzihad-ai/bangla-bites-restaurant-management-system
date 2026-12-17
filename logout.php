@@ -1,12 +1,12 @@
 
 <?php
 
-require_once __DIR__ . '/includes/functions.php';
+require_once __DIR__ . '/../includes/functions.php';
 
-unset($_SESSION['customer']);
+unset($_SESSION['admin']);
 
 session_regenerate_id(true);
 
-flash('success', 'You have been logged out.');
+flash('success', 'Administrator logged out successfully.');
 
-redirect('index.php');
+redirect('login.php');
