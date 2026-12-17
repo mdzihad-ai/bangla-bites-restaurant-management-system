@@ -1,6 +1,6 @@
-# BANGLA BITES — PHP & MySQL Restaurant Management System
+# BANGLA BITES – Authentic Bangladeshi Restaurant in Indonesia
 
-*BANGLA BITES* is a database-driven restaurant website and management system developed as a Web Programming course final project. It provides a platform for customers to explore Bangladeshi cuisine, browse food menus, place orders, and interact with the restaurant.
+*BANGLA BITES* is a database-driven restaurant website and management system developed as my Web Programming course final project. It provides a platform for customers to explore Bangladeshi cuisine, browse food menus, place orders, and interact with the restaurant.
 
 The application also includes a secure administrative dashboard for managing restaurant operations, including food items, categories, customer orders, customer accounts, reviews, contact messages, and restaurant settings.
 
@@ -303,10 +303,11 @@ database/bangla_bites_db.sql
 
 ---
 
-# 9. Project Directory Structure
+## 9. Project Directory Structure
 
-The main project directory is organized as follows:
+The BANGLA BITES project follows a modular directory structure to keep the source code organized, maintainable, and easy to navigate. The main directories and files are arranged as follows:
 
+```text
 bangla-bites/
 │
 ├── admin/
@@ -324,6 +325,9 @@ bangla-bites/
 │   └── settings.php
 │
 ├── assets/
+│   ├── css/
+│   ├── js/
+│   └── images/
 │
 ├── config/
 │   └── database.php
@@ -337,7 +341,6 @@ bangla-bites/
 │   └── header.php
 │
 ├── .htaccess
-│
 ├── about.php
 ├── cart.php
 ├── checkout.php
@@ -352,7 +355,16 @@ bangla-bites/
 ├── register.php
 ├── reviews.php
 └── setup-admin.php
+```
 
+**Directory Overview**
+
+- **admin/** – Contains the administrative dashboard and management modules for categories, customers, food items, orders, reviews, messages, loyalty settings, and restaurant configuration.
+- **assets/** – Stores the website's frontend resources, including CSS stylesheets, JavaScript files, and images.
+- **config/** – Contains the database connection configuration.
+- **database/** – Contains the SQL file used to create and initialize the project database.
+- **includes/** – Contains reusable PHP files, including common functions, the website header, and footer.
+- **Root PHP files** – Implement the main customer-facing website, including the homepage, menu, shopping cart, checkout, registration, login, order history, reviews, and contact pages.
 ---
 
 # 10. Security and Data Protection
@@ -392,9 +404,7 @@ Before deploying it to a public production server:
 # 11. Payment Method
 
 The application uses **Cash on Delivery (COD)** as its sample payment method.
-
 Customers can place orders without requiring an online payment gateway.
-
 No simulated or fake online payment processing is included in the project.
 
 ---
@@ -464,24 +474,18 @@ The following limitations should be considered:
 
 # 14. Academic Project Information
 
-Project Name: BANGLA BITES — PHP & MySQL Restaurant Management System
-
+Project Name: BANGLA BITES – Authentic Bangladeshi Restaurant in Indonesia
 Project Type: Web Programming Final Project
-
 Project Category: Restaurant Website and Management System
-
 Backend: PHP
-
 Database: MySQL / MariaDB
-
 Frontend: HTML5, CSS3, Bootstrap 5, JavaScript
-
 Development Environment: Laragon (Windows)
 
 ---
 
 # 15. License and Usage
 
-This project was developed for educational purposes as part of a Web Programming course.
+This project was developed for educational purposes as part of my Web Programming course.
 It demonstrates the practical implementation of PHP-based web development, relational database management, authentication, CRUD operations, session management, and responsive website design.
-The project may be used for learning, demonstration, and academic evaluation.
+The project only used for learning, demonstration, and academic evaluation.
